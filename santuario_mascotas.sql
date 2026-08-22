@@ -66,6 +66,29 @@ ALTER TABLE `mascotas`
 --
 ALTER TABLE `mascotas`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `inventario`
+--
+
+CREATE TABLE `inventario` (
+  `codigo` int(11) NOT NULL,
+  `nombre_mascota` varchar(100) NOT NULL,
+  `costo` decimal(10,2) NOT NULL DEFAULT 0.00,
+  `porc_venta` decimal(5,2) NOT NULL DEFAULT 0.00,
+  `precio_venta` decimal(10,2) NOT NULL DEFAULT 0.00,
+  `Imagen` varchar(255) NOT NULL DEFAULT '',
+  `Fecha` date DEFAULT NULL,
+  `stock` int(11) NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+ALTER TABLE `inventario`
+  ADD PRIMARY KEY (`codigo`);
+
+ALTER TABLE `inventario`
+  MODIFY `codigo` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

@@ -80,6 +80,7 @@ $numeroPaginas  = ceil($totalMascotas / $cantRegistros);
     <nav class="main-nav" aria-label="Menú principal">
         <a href="#registro-pacientes"><i class="fa fa-plus"></i> Registro</a>
         <a href="#lista-pacientes"><i class="fa fa-list"></i> Pacientes</a>
+        <a href="inventario.php"><i class="fa fa-boxes-stacked"></i> Inventario</a>
         <a href="#"><i class="fa fa-calendar-check"></i> Agenda</a>
     </nav>
 
